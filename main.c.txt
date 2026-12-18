@@ -1,0 +1,34 @@
+#include <stdio.h>
+
+int countVowels(char text[])
+{
+    int count = 0;
+
+    for(int i = 0; text[i] != '\0'; i++)
+    {
+        if(text[i] == 'a' || text[i] == 'A' ||
+           text[i] == 'e' || text[i] == 'E' ||
+           text[i] == 'i' || text[i] == 'I' ||
+           text[i] == 'o' || text[i] == 'O' ||
+           text[i] == 'u' || text[i] == 'U')
+        {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+int main()
+{
+    char text[100];
+
+    printf("Enter a word: ");
+    scanf("%s", text);
+
+    int result = countVowels(text);
+
+    printf("Vowels: %d\n", result);
+
+    return 0;
+}
